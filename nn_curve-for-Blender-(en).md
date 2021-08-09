@@ -32,6 +32,8 @@ After installation, each function is executed from the menu displayed by `object
 The menu display is `object.nntools_curve_menu ()`. Please register the hotkey and use it.
 
 ### Make curve
+![fig_make](https://user-images.githubusercontent.com/159296/128698398-ba112edb-5658-48b0-8d9d-c699cccc4d56.png)
+
 Select the edge for which you want to create a curve and execute it.
 
 A curve is created from the selected edge column.
@@ -39,11 +41,15 @@ A curve is created from the selected edge column.
 If there are multiple consecutive edge columns, create multiple curves with one connection.
 
 ### Rebuild curve
+![fig_rebuild](https://user-images.githubusercontent.com/159296/128698409-0a8b3f69-cd8a-456a-af8e-bf56f1cb072b.png)
+
 Rebuilds the selected curve with the specified number of control points.
 
 After deciding the number of control points, adjust the length of the handle with the parameter so that it is close to the original shape.
 
 ### Fit to curve (keep ratio)
+![fig_fit](https://user-images.githubusercontent.com/159296/128698419-326e138e-ac79-486b-b3bf-dac56731643a.png)
+
 Match the shape of the edge with the shape of the curve.
 Maintains the ratio of lengths between the original edges.
 
@@ -52,15 +58,21 @@ Match the shape of the edge with the shape of the curve.
 Equalize all edge lengths.
 
 ### Delete curves
+![fig_delete](https://user-images.githubusercontent.com/159296/128698423-da3f42a2-92fd-4a47-b3d9-0af4c9d92cca.png)
+
 Select the object from which the curve is generated, and execute.
 Only the curves created from that object will be deleted.
 
 ### Add bevel
+![fig_bevel](https://user-images.githubusercontent.com/159296/128698426-047d51ab-ab3d-41c6-98bd-2beb8fddd002.png)
+
 Execute with the curve selected.
 Adds a bevel to the selected curve. it doesn't have to be a curve created with this tool.
 The bevel uses standard Blender functionality in the geometry group within the object data properties of the curve object.
 
 ### Share bevel
+![fig_share](https://user-images.githubusercontent.com/159296/128698433-20c83157-d61f-421c-8e78-8f24e9ecd664.png)
+
 Share the bevel of the selected object with the bevel of the active object.
 The same data is shared by the link.
 
