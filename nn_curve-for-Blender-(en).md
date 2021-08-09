@@ -1,5 +1,4 @@
-- [日本語](https://github.com/ichiyonnana/nn_curve_b/wiki/nn_curve-for-Blender-(ja))
-- English
+[日本語](https://github.com/ichiyonnana/nn_curve_b/wiki/nn_curve-for-Blender-(ja))
 
 ## Overview
 It is an add-on that has the following functions:
