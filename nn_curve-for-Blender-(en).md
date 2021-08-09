@@ -1,4 +1,18 @@
 [日本語](https://github.com/ichiyonnana/nn_curve_b/wiki/nn_curve-for-Blender-(ja))
+## What is NN Edit Mesh By Curve ?
+
+This add-on is a tool for editing a part of the mesh neatly and accurately using curves.
+
+You can align the vertices of polygons on the ideal shape created by the curve.
+
+Also, the curve for that can be easily created as a Bezier curve from the edge to be edited.
+
+Even if the selected edge is divided into multiple parts, it will automatically create multiple curves for each connection.
+
+You can reconstruct a curve with a large number of points with a specified number of points.
+
+You can set the bevel for multiple curves at once. In addition, you can easily share the bevel shape with multiple curves.
+
 
 ## Overview
 It is an add-on that has the following functions:
