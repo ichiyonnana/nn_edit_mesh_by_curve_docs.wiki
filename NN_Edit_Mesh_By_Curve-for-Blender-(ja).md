@@ -88,7 +88,7 @@
 選択オブジェクトのベベルをアクティブオブジェクトのベベルで統一します。
 リンクにより同一のデータを共有します。
 
-### Poupu Menu
+### Popup Menu
 ![fig_pupupmenu](https://user-images.githubusercontent.com/159296/129099681-e96dd5a4-b7f1-4f48-9f62-9c1ac49df948.png)
 
 サイドバーと同じ内容のポップアップメニューを表示します。
