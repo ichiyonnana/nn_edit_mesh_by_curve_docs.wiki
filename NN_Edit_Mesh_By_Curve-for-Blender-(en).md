@@ -88,7 +88,7 @@ The bevel uses standard Blender functionality in the geometry group within the o
 Share the bevel of the selected object with the bevel of the active object.
 The same data is shared by the link.
 
-### Poupu Menu
+### Popup Menu
 ![fig_pupupmenu](https://user-images.githubusercontent.com/159296/129099681-e96dd5a4-b7f1-4f48-9f62-9c1ac49df948.png)
 
 Displays a pop-up menu with the same content as the sidebar.
