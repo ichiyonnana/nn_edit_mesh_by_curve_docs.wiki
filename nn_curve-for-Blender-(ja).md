@@ -23,8 +23,10 @@
 
 
 ## インストール
-通常通りアドオンの zip を Blender からインストールしてください。
-インストール後、各機能は object.nntools_curve_menu() で表示されるメニューから実行します。
+1. 通常通りアドオンの zip を Blender からインストールしてください。
+1. インストール後はサイドバーの "NNTools" タブに "NN Edit Mesh By Curve" グループが追加されます。
+
+![fig_sidebar_en](https://user-images.githubusercontent.com/159296/129099022-8ec10b38-9737-4d67-b179-9a1b17727006.png)
 
 ## 基本的な使い方
 ### カーブによるポリゴン変形
@@ -41,12 +43,8 @@
 1. オペレータプロパティから幅や高さと各方向の解像度を変更します。
 
 ## UI説明
-![nn_curve_b](https://user-images.githubusercontent.com/159296/128659611-6a4253c2-d143-40a8-95bb-3f0900e635b9.png)
-
-メニューの表示は `object.nntools_curve_menu()` です。ホットキー登録して使用してください。
-
 ### Make curve
-![fig_make](https://user-images.githubusercontent.com/159296/128698398-ba112edb-5658-48b0-8d9d-c699cccc4d56.png)
+![fig_make](https://user-images.githubusercontent.com/159296/129099040-f8ea98e4-3037-483d-8798-f240d0c84bbe.png)
 
 カーブを作成したいエッジを選択して実行します。
 
@@ -55,13 +53,13 @@
 複数の連続したエッジ列がある場合はつながりをひとつとして複数のカーブを作成します。
 
 ### Rebuild curve
-![fig_rebuild](https://user-images.githubusercontent.com/159296/128698409-0a8b3f69-cd8a-456a-af8e-bf56f1cb072b.png)
+![fig_rebuild](https://user-images.githubusercontent.com/159296/129099057-ae62ed1e-6d0e-4179-9d27-7482f6f2d86c.png)
 
 選択中のカーブを指定の制御点数で再構築します。
 制御点数を決めた後、パラメーターでハンドルの長さを調整し元の形に近くなるよう調整します。
 
 ### Fit to curve (keep ratio)
-![fig_fit](https://user-images.githubusercontent.com/159296/128698419-326e138e-ac79-486b-b3bf-dac56731643a.png)
+![fig_fit](https://user-images.githubusercontent.com/159296/129099063-40aaff75-747d-46be-89f0-0344fb18301b.png)
 
 カーブの形にてエッジの形を一致させます。
 元のエッジ同士の長さの比率を維持します。
@@ -71,13 +69,13 @@
 エッジ同士の長さの比率が均等になるようにします。
 
 ### Delete curves
-![fig_delete](https://user-images.githubusercontent.com/159296/128698423-da3f42a2-92fd-4a47-b3d9-0af4c9d92cca.png)
+![fig_delete](https://user-images.githubusercontent.com/159296/129099070-89a66933-7cf6-4a5e-b914-a2522cb1fc6c.png)
 
 カーブを生成するのに使用したオブジェクトを選択した状態で実行します。
 そのオブジェクトから作成したカーブだけがすべて削除されます。
 
 ### Add bevel
-![fig_bevel](https://user-images.githubusercontent.com/159296/128698426-047d51ab-ab3d-41c6-98bd-2beb8fddd002.png)
+![fig_bevel](https://user-images.githubusercontent.com/159296/129099073-a7b52958-8263-4e20-b9f2-d5387431e634.png)
 
 カーブを選択した状態で実行します。
 選択しているカーブにベベルを追加します。
@@ -85,10 +83,16 @@
 ベベルはカーブオブジェクトのオブジェクトデータプロパティ内のジオメトリグループにある Blender 標準の機能を使用しています。
 
 ### Share bevel
-![fig_share](https://user-images.githubusercontent.com/159296/128698433-20c83157-d61f-421c-8e78-8f24e9ecd664.png)
+![fig_share](https://user-images.githubusercontent.com/159296/129099086-03638c89-c69b-4bee-bc2e-8d2c20a82369.png)
 
 選択オブジェクトのベベルをアクティブオブジェクトのベベルで統一します。
 リンクにより同一のデータを共有します。
+
+### Poupu Menu
+![fig_pupupmenu](https://user-images.githubusercontent.com/159296/129099681-e96dd5a4-b7f1-4f48-9f62-9c1ac49df948.png)
+
+サイドバーと同じ内容のポップアップメニューを表示します。
+もしサイドバーよりもポップアップメニューを使用したい場合はこのボタンを右クリックからホットキーに登録してください。
 
 ## 制限事項
 - 選択エッジがループしている場合は [Make curve] を押下してもカーブは作成されません。
