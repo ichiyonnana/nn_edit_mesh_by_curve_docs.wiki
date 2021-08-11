@@ -54,6 +54,7 @@ If there are multiple consecutive edge columns, create multiple curves with one 
 
 ### Rebuild curve
 ![fig_rebuild](https://user-images.githubusercontent.com/159296/129099057-ae62ed1e-6d0e-4179-9d27-7482f6f2d86c.png)
+
 Rebuilds the selected curve with the specified number of control points.
 
 After deciding the number of control points, adjust the length of the handle with the parameter so that it is close to the original shape.
