@@ -1,4 +1,4 @@
-[English](https://github.com/ichiyonnana/nn_curve_b/wiki/nn_curve-for-Blender-(en))
+[English](https://github.com/ichiyonnana/NN_Edit_Mesh_By_Curve_Docs/wiki/NN_Edit_Mesh_By_Curve-for-Blender-(en))
 
 ## NN Edit Mesh By Curve とは?
 このアドオンはカーブを使ってメッシュの一部を綺麗で正確に編集するためのツールです。
